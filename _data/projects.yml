@@ -62,7 +62,7 @@
       desc: A hands-on curriculum for implementing language model architectures from scratch, from a bigram model to MoE, state-space, and diffusion models.
       tags: [LLMs, Learning]
 
-    - name: dsh Browser Agent
+    - name: dsh-browser-agent
       url: https://github.com/natgurlain/dsh-browser-agent
       desc: A browser extension and DeepSeek Harness plugin that lets the agent work in your own browser, with every action shown for you to watch and approve.
       tags: [AI agents]
