@@ -62,6 +62,16 @@
       desc: A hands-on curriculum for implementing language model architectures from scratch, from a bigram model to MoE, state-space, and diffusion models.
       tags: [LLMs, Learning]
 
+    - name: dsh Browser Agent
+      url: https://github.com/natgurlain/dsh-browser-agent
+      desc: A browser extension and DeepSeek Harness plugin that lets the agent work in your own browser, with every action shown for you to watch and approve.
+      tags: [AI agents]
+
+    - name: dsh-free-web-search
+      url: https://github.com/natgurlain/dsh-free-web-search
+      desc: A free web-search provider for DeepSeek Harness, working with no API key and falling back across Tavily, Brave, SearXNG, Wikipedia and Hacker News.
+      tags: [AI agents, Search]
+
     - name: Kaggle Bible
       url: https://github.com/natgurlain/kaggle-bible
       desc: An evidence-backed field guide to Kaggle competitions, covering what worked, how it was validated, what it cost, and what transfers.
