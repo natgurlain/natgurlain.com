@@ -2,18 +2,133 @@
 # Entries with an icon show it; without one they get a GitHub mark.
 # Tags are topics (what the project is about), not tech stack.
 
-- title: Products
+- title: Featured
+  id: featured
+  featured: true
   items:
+    - name: Seraph
+      url: https://seraph.quest
+      icon: /assets/icons/seraph.svg
+      desc: Workspace-first AI assistant with long-term memory, proactive scheduling, tool and browser use, and an operator cockpit.
+      tags: [AI agents, Open source]
+
+    - name: Hangar
+      url: https://github.com/natgurlain/hangar
+      desc: Serve open models on your own GPUs behind one OpenAI-compatible endpoint. Pinned TOML recipes with sha256 verification, per-GPU bays, swap on request, RTX 3090 tuned.
+      tags: [Local LLMs, Infrastructure]
+
     - name: Leitro
       url: https://leitro.xyz
       icon: /assets/icons/leitro.svg
       desc: AI flashcards made from your own material, with mnemonics for the tricky parts and spaced repetition to make it stick.
       tags: [AI, Learning]
 
+    - name: Utter
+      url: https://github.com/natgurlain/utter
+      desc: Native Swift push-to-talk dictation for the macOS menu bar. Speech recognition runs 100% on-device; nothing is stored or sent anywhere.
+      tags: [macOS, Local-first]
+
+- title: AI Agents & DeepSeek Harness
+  id: agents
+  items:
+    - name: MAAS
+      url: https://github.com/neurion-ai/maas
+      desc: Codex-first control plane for supervising autonomous coding agents, with governed runs, explicit review and recovery, project memory, and full traces.
+      tags: [AI agents, Developer tools]
+
+    - name: dsh-browser-agent
+      url: https://github.com/natgurlain/dsh-browser-agent
+      desc: Browser extension and DeepSeek Harness plugin for real browser automation with approval cards, a kill switch, and rules that assume web pages are hostile.
+      tags: [AI agents, Browser]
+
+    - name: dsh-remote
+      url: https://github.com/natgurlain/dsh-remote
+      desc: "SSH remote development for DeepSeek Harness: UI, models, and keys stay local while files, shell, search, and sandbox run on a remote host."
+      tags: [AI agents, SSH]
+
+    - name: dsh-dreaming
+      url: https://github.com/natgurlain/dsh-dreaming
+      desc: Memory consolidation for DeepSeek Harness that synthesizes past sessions into reviewed, versioned memory.
+      tags: [AI agents, Memory]
+
+    - name: dsh-self-context
+      url: https://github.com/natgurlain/dsh-self-context
+      desc: Graph-based context self-management packaged as a DeepSeek Harness plugin.
+      tags: [AI agents, Context]
+
+    - name: dsh-hangar
+      url: https://github.com/natgurlain/dsh-hangar
+      desc: GPU bay monitor, quota tracker, and model controls connecting Hangar directly inside DeepSeek Harness.
+      tags: [AI agents, Local LLMs]
+
+  more_label: 9 more DeepSeek Harness plugins
+  more:
+    - name: dsh-free-web-search
+      url: https://github.com/natgurlain/dsh-free-web-search
+      desc: Free web-search provider with Tavily, Brave, SearXNG, Wikipedia, and Hacker News fallbacks.
+
+    - name: dsh-token-usage
+      url: https://github.com/natgurlain/dsh-token-usage
+      desc: Token usage tracker aggregating sessions by day, model, project, and workspace from DSH logs.
+
+    - name: dsh-approvals-relay
+      url: https://github.com/natgurlain/dsh-approvals-relay
+      desc: Subagent approval cards in the lead conversation plus Mac or phone notifications while away.
+
+    - name: dsh-backup-model
+      url: https://github.com/natgurlain/dsh-backup-model
+      desc: Automatic model failover when a local or primary model server cannot be reached.
+
+    - name: dsh-code-checker
+      url: https://github.com/natgurlain/dsh-code-checker
+      desc: Surfaces type errors and missing imports to the agent immediately after an edit.
+
+    - name: dsh-dev-ports
+      url: https://github.com/natgurlain/dsh-dev-ports
+      desc: Allocates dev server ports from your machine's port registry and exposes friendly URLs.
+
+    - name: dsh-health-check
+      url: https://github.com/natgurlain/dsh-health-check
+      desc: Single-page diagnostic showing whether models, plugins, SSH hosts, and the browser work.
+
+    - name: dsh-prompt-improver
+      url: https://github.com/natgurlain/dsh-prompt-improver
+      desc: Rewrites composer drafts using your project's real files and conversation context.
+
+    - name: dsh-queue-keeper
+      url: https://github.com/natgurlain/dsh-queue-keeper
+      desc: Preserves queued conversation messages across DeepSeek Harness restarts.
+
+- title: Local LLMs & ML Research
+  id: ml
+  items:
+    - name: inkling-3090
+      url: https://github.com/natgurlain/inkling-3090
+      desc: Pinned setup, OpenAI-compatible serving (384K context, vision), and reproducible llamAmpere vs. maya-ik2 benchmarks on a single RTX 3090.
+      tags: [Local LLMs, Benchmarks]
+
+    - name: Kaggle Bible
+      url: https://kaggle-bible.vercel.app
+      desc: Evidence-backed field guide to Kaggle competitions covering validation, features, compute tradeoffs, failure modes, and what transfers.
+      tags: [Machine learning, Research]
+
+    - name: awesome-llm-architectures
+      url: https://github.com/natgurlain/awesome-llm-architectures
+      desc: Structured learning roadmap (48 implementation projects, 150-model catalog) for building language model architectures from scratch.
+      tags: [LLMs, Learning]
+
+    - name: alpha-q
+      url: https://github.com/natgurlain/alpha-q
+      desc: Deep reinforcement learning for Atari, built step by step from DQN to Rainbow, with MLflow experiment tracking.
+      tags: [Reinforcement learning]
+
+- title: Products
+  id: products
+  items:
     - name: From The Greats
       url: https://fromthegreats.com
       icon: /assets/icons/fromthegreats.svg
-      desc: Books recommended by great builders, investors, and thinkers, with every recommendation linked to its source.
+      desc: Books recommended by great builders, investors, and thinkers, with every recommendation linked to its primary source.
       tags: [Books, Research]
 
     - name: StakeScope
@@ -28,61 +143,30 @@
       desc: Compares estimates of the world's AI compute with the compute needed to emulate a human brain, using Epoch AI data.
       tags: [AI, Data visualization]
 
-- title: Open source
-  items:
-    # Open source, but links to its own site (which links to github.com/seraph-quest/seraph).
-    - name: Seraph
-      url: https://seraph.quest
-      icon: /assets/icons/seraph.svg
-      desc: An AI assistant with long-term memory that plans ahead, uses your tools and browser, and keeps you in control of what it does.
-      tags: [AI agents, Productivity]
+    - name: Certo
+      url: https://github.com/natgurlain/certo
+      desc: Bonded refunds for paid AI agent API calls, verified on NEAR.
+      tags: [AI agents, Blockchain]
 
+- title: Local-First Tools
+  id: tools
+  items:
     - name: WorkWall
       url: https://github.com/natgurlain/workwall
-      desc: A browser extension that blocks distracting sites during your focus hours and shows where your time actually goes.
-      tags: [Productivity]
+      desc: Dependency-free browser extension that blocks distracting sites during focus hours, tracks active time, and measures the distraction reflex.
+      tags: [Productivity, Browser]
 
     - name: Hush
       url: https://github.com/natgurlain/hush
-      desc: A browser extension that hides feeds, Shorts, trends and other distractions on YouTube, X, Reddit, Facebook, Instagram and LinkedIn.
-      tags: [Productivity]
+      desc: Zero-library browser extension hiding feeds, Shorts, trends, and other distractions on YouTube, X, Reddit, Facebook, Instagram, and LinkedIn.
+      tags: [Productivity, Browser]
 
     - name: Repaint
       url: https://github.com/natgurlain/repaint
-      desc: A browser extension for restyling any website with your own CSS, with a live editor and everything kept on your device.
-      tags: [Customization]
+      desc: Restyle any website with your own CSS and a live editor; local-only, no account, no libraries.
+      tags: [Customization, Browser]
 
     - name: Brace
       url: https://github.com/natgurlain/brace
-      desc: A browser extension that turns raw JSON into a readable, collapsible tree, keeps numbers exactly as written, and adds a paste-and-format page.
-      tags: [Developer tools]
-
-    - name: awesome-llm-architectures
-      url: https://github.com/natgurlain/awesome-llm-architectures
-      desc: A hands-on curriculum for implementing language model architectures from scratch, from a bigram model to MoE, state-space, and diffusion models.
-      tags: [LLMs, Learning]
-
-    - name: dsh-browser-agent
-      url: https://github.com/natgurlain/dsh-browser-agent
-      desc: A browser extension and DeepSeek Harness plugin that lets the agent work in your own browser, with every action shown for you to watch and approve.
-      tags: [AI agents]
-
-    - name: dsh-free-web-search
-      url: https://github.com/natgurlain/dsh-free-web-search
-      desc: A free web-search provider for DeepSeek Harness, working with no API key and falling back across Tavily, Brave, SearXNG, Wikipedia and Hacker News.
-      tags: [AI agents, Search]
-
-    - name: Kaggle Bible
-      url: https://github.com/natgurlain/kaggle-bible
-      desc: An evidence-backed field guide to Kaggle competitions, covering what worked, how it was validated, what it cost, and what transfers.
-      tags: [Machine learning, Research]
-
-    - name: MAAS
-      url: https://github.com/neurion-ai/maas
-      desc: A control plane for supervising Codex coding agents, with governed runs, review and recovery, project memory, and full logs and traces.
-      tags: [AI agents, Developer tools]
-
-    - name: alpha-q
-      url: https://github.com/natgurlain/alpha-q
-      desc: Deep reinforcement learning for Atari, built up step by step from DQN to Rainbow, with MLflow experiment tracking.
-      tags: [Reinforcement learning]
+      desc: Readable, collapsible JSON viewer and paste-and-format page with lossless numbers; local-only, no libraries.
+      tags: [Developer tools, Browser]

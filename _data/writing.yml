@@ -1,14 +1,7 @@
 # Recent Substack posts shown on the home page, newest first.
-# GitHub Pages can't fetch the feed at build time, so update this by hand when you publish.
+# Synced automatically from https://natgurlain.substack.com/feed (posts from 2026-01-01 onward)
+# by .github/workflows/sync-substack.yml.
 
-- title: The Difference Between Knowing More and Being Smarter
-  url: https://natgurlain.substack.com/p/the-difference-between-knowing-more
-  date: 2026-04-30
-
-- title: Exploring the Impossibility of Extremes in Financial Markets
-  url: https://natgurlain.substack.com/p/new-kaggle-notebook-exploring-the
-  date: 2025-12-13
-
-- title: Validating the Sigma of the 1987 Stock Market Crash
-  url: https://natgurlain.substack.com/p/new-kaggle-notebook-validating-the
-  date: 2025-12-11
+- title: "The Difference Between Knowing More and Being Smarter"
+  url: "https://natgurlain.substack.com/p/the-difference-between-knowing-more"
+  date: "2026-04-30"
